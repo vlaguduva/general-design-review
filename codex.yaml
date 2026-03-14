@@ -1,0 +1,6 @@
+name: general-design-review 
+version: 1.0
+description: Structured review framework for technical documents such as design docs, RFCs, architecture proposals, and technical specs.
+
+skills:
+  - skills/general-design-review/skill.yaml

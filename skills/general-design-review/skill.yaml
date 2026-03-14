@@ -1,0 +1,22 @@
+name: general-design-review
+
+description: >
+  Structured review framework for architecture proposals,
+  design docs, RFCs, and technical specifications.
+
+visibility: public
+
+triggers:
+  - review
+  - review doc
+  - review design
+  - review proposal
+  - critique
+  - architecture review
+  - design review
+  - security review
+  - performance review
+  - day 2 ops review
+  - what is missing
+
+prompt: prompt.md
